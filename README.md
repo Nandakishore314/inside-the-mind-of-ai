@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+#Inside the Mind of an AI 🌌🧠
 
-## Getting Started
+An immersive cinematic AI experience built to visualize artificial intelligence as a navigable anti-gravity universe.
 
-First, run the development server:
+This project explores how AI concepts like neural networks, embeddings, prediction systems, and hallucinations can be transformed into interactive spatial storytelling experiences instead of traditional dashboards.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+✨ Features:
+• Cinematic frame-sequence rendering
+• AI-inspired immersive environments
+• Anti-gravity interaction design
+• Smooth scene transitions
+• Futuristic UI/UX aesthetics
+• Spatial storytelling experience
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+🛠 Tech Stack:
+• Next.js
+• React Three Fiber
+• GSAP
+• Canvas-based rendering
+• Advanced animation systems
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+🌐 Live Demo:
+https://insidethemindofanai.netlify.app
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Built as an experiment at the intersection of:
+AI × Cinematic Design × Interactive Web Experiences
 
-## Learn More
+AI × Cinematic Design × Interactive Web Experiences
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+#NextJS #ThreeJS #AI #CreativeCoding #ReactJS #WebDevelopment #Frontend #MachineLearning #UIUX #WebGL
